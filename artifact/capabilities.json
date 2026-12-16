@@ -1,0 +1,12 @@
+{
+  "db": { "rules": [{ "path": "", "read": "owner", "write": "owner" }] },
+  "sample": { "images": true },
+  "dictation": {},
+  "mcp": {
+    "servers": [
+      { "server": "Gmail", "tools": ["search_threads"] },
+      { "server": "host:crest", "tools": ["list_tabs", "read_page_text"] }
+    ]
+  },
+  "desktop": {}
+}
